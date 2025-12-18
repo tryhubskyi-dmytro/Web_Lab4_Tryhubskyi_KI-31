@@ -1,0 +1,79 @@
+/* Стилі кнопки перемикача меню */
+.nav-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: #fff;
+  cursor: pointer;
+}
+
+.nav-toggle__bar {
+  display: block;
+  width: 18px;
+  height: 2px;
+  background: var(--dark);
+  margin: 4px auto;
+  border-radius: 2px;
+}
+
+/* Адаптивність для планшетів (до 900px) */
+@media (max-width: 900px) {
+  .hero-inner,
+  .feature-grid,
+  .tour-grid,
+  .grid-2,
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Адаптивність для мобільних пристроїв (до 780px) */
+@media (max-width: 780px) {
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-list {
+    position: absolute;
+    right: 16px;
+    top: 64px;
+    display: none;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 10px;
+    box-shadow: var(--shadow);
+    min-width: 220px;
+  }
+
+  .site-nav.is-open .nav-list {
+    display: flex;
+  }
+
+  .site-nav {
+    position: relative;
+  }
+
+  .theme-toggle {
+    display: none;
+  }
+}
+
+/* Налаштування для темної теми */
+body.dark-theme .nav-toggle {
+  background: rgba(17, 24, 39, 0.72);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .nav-toggle__bar {
+  background: #e5e7eb;
+}
+
+body.dark-theme .nav-list {
+  background: rgba(17, 24, 39, 0.92);
+}

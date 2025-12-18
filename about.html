@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Проєкт TravelMate: місія, аудиторія та переваги сервісу.">
+  <title>Про нас — TravelMate</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="TravelMate — на головну">
+      <img src="images/logo.png" alt="Логотип TravelMate: валіза та глобус" width="44" height="44" loading="eager">
+      <span class="brand-name">TravelMate</span>
+    </a>
+    <nav class="site-nav" aria-label="Головна навігація">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+    <span class="nav-toggle__bar"></span>
+    <span class="nav-toggle__bar"></span>
+    <span class="nav-toggle__bar"></span>
+    <span class="visually-hidden">Відкрити меню</span>
+  </button>
+  <ul id="nav-list" class="nav-list">
+    <li><a href="index.html">Головна</a></li>
+    <li><a href="catalog.html">Тури</a></li>
+    <li><a href="about.html">Про нас</a></li>
+    <li><a href="contacts.html">Контакти</a></li>
+  </ul>
+</nav>
+    <button class="theme-toggle" type="button" data-action="toggle-theme" aria-pressed="false">Змінити тему</button>
+  </div>
+</header>
+  <main class="site-main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Про TravelMate</h1>
+        <p class="muted">Сервіс для мандрівників, який допомагає планувати поїздки швидко та зручно.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card"><h2>Місія</h2><p>Зробити подорожі доступними й зрозумілими: показувати напрямки, пояснювати деталі та допомагати з планом поїздки на різні бюджети.</p></article>
+        <article class="card"><h2>Для кого</h2><ul><li><strong>Студенти:</strong> короткі поїздки та лайфхаки</li><li><strong>Молоді спеціалісти:</strong> готові програми на 3–7 днів</li><li><strong>Сімʼї:</strong> комфорт і безпечні локації</li></ul></article>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <article class="card">
+          <h2>Команда</h2>
+          <p><strong>Тригубський Дмитро</strong>, КІ-31 — розробка та дизайн навчального проєкту.</p>
+          <p class="muted">Фокус: чиста структура, адаптивність, інтерактивність (DOM, події, валідація форм).</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-note">
+      Порада: для найкращих цін перевіряйте сезонність та бронюйте завчасно.
+    </p>
+    <p>&copy; 2025 TravelMate. Всі права захищено.</p>
+    <p class="footer-meta">Сьогодні: <span id="footer-date"></span></p>
+  </div>
+</footer>
+</body>
+</html>
